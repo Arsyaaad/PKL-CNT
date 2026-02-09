@@ -1,0 +1,21 @@
+# --- React / Frontend ---
+node_modules/
+nidejia-prototype/node_modules/
+react/node_modules/
+.env
+
+# --- Laravel / Backend --
+# vendor/
+#/nidejia-prototype/vendor/
+#.env
+#/nidejia-prototype/.env
+#storage/*.key
+#/public/storage
+#/public/hot
+#/storage/*.key
+#/vendor
+#.phpunit.result.cache
+#Homestead.json
+#Homestead.yaml
+#npm-debug.log
+#yarn-error.log
